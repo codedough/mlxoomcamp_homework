@@ -3,5 +3,3 @@
 __pycache__/
 08-DeepLearning/data/
 08-DeepLearning/data.zip
-08-DeepLearning/history_baseline.json
-08-DeepLearning/history_augmented.json
