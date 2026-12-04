@@ -3,3 +3,4 @@
 __pycache__/
 08-DeepLearning/data/
 08-DeepLearning/data.zip
+09-Serverless/hair_classifier_v1.onnx.data
